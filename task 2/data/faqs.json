@@ -1,0 +1,123 @@
+[
+  {
+    "question": "What is the delivery time?",
+    "answer": "Delivery usually takes 3 to 5 business days."
+  },
+  {
+    "question": "Can I return a product?",
+    "answer": "Yes, products can be returned within 7 days of delivery, subject to the return policy."
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "You can track your order using the tracking link provided in your confirmation email."
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "We accept UPI, debit cards, credit cards and net banking."
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "You can request order cancellation before the product is shipped."
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Cash on delivery is available for eligible delivery locations."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can contact our customer support team through the help section."
+  },
+  {
+    "question": "Are there any delivery charges?",
+    "answer": "Delivery charges depend on the product and delivery location."
+  },
+  {
+    "question": "What if I receive a damaged product?",
+    "answer": "Please contact customer support and provide photos of the damaged product."
+  },
+  {
+    "question": "How do I get a refund?",
+    "answer": "Refunds are processed after the returned product is inspected and approved."
+  }
+  ,
+{
+  "question": "How can I change my delivery address?",
+  "answer": "You can update your delivery address before your order is shipped."
+},
+{
+  "question": "Can I change my order after placing it?",
+  "answer": "Order changes may be possible before the product is processed or shipped."
+},
+{
+  "question": "How do I know if my order is confirmed?",
+  "answer": "You will receive an order confirmation message or email after successful placement."
+},
+{
+  "question": "What should I do if my order is delayed?",
+  "answer": "Please check your tracking details or contact customer support for assistance."
+},
+{
+  "question": "Do you provide international shipping?",
+  "answer": "International shipping availability depends on the delivery destination."
+},
+{
+  "question": "Can I exchange a product?",
+  "answer": "Product exchanges are available for eligible items according to the exchange policy."
+},
+{
+  "question": "How long does a refund take?",
+  "answer": "Refund processing time depends on the payment method and bank."
+},
+{
+  "question": "Can I return a product without its packaging?",
+  "answer": "Returned products should generally include their original packaging and accessories."
+},
+{
+  "question": "How can I check product availability?",
+  "answer": "You can check product availability on the product details page."
+},
+{
+  "question": "Are product prices inclusive of taxes?",
+  "answer": "Applicable taxes are displayed during checkout."
+},
+{
+  "question": "Can I use multiple discount coupons?",
+  "answer": "Multiple discount coupons may not be combined unless the offer terms allow it."
+},
+{
+  "question": "How do I apply a discount coupon?",
+  "answer": "Enter your valid coupon code in the discount section during checkout."
+},
+{
+  "question": "Is my online payment secure?",
+  "answer": "Payments are processed through secure payment gateways."
+},
+{
+  "question": "What happens if my payment fails?",
+  "answer": "If your payment fails, check your bank account and retry using an available payment method."
+},
+{
+  "question": "Can I order a product as a gift?",
+  "answer": "Gift ordering options depend on the product and available services."
+},
+{
+  "question": "Do products come with a warranty?",
+  "answer": "Warranty coverage depends on the product and manufacturer."
+},
+{
+  "question": "How can I download my invoice?",
+  "answer": "You can download your invoice from your order details section."
+},
+{
+  "question": "What should I do if I receive the wrong product?",
+  "answer": "Contact customer support and provide your order details to request a replacement or return."
+},
+{
+  "question": "Can I save products for later?",
+  "answer": "You can add products to your wishlist if the feature is available."
+},
+{
+  "question": "How do I delete my customer account?",
+  "answer": "Contact customer support or use the account settings to request account deletion."
+}
+]
